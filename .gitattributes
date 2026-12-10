@@ -1,0 +1,10 @@
+*.npz -text
+*.pt -text
+*.mp4 -text
+*.webp -text
+*.png -text
+*.3mf -text
+*.stl -text
+*.STL -text
+# Preserve upstream robot-model bytes, including their original line endings.
+resources/g1_description/** -text whitespace=-blank-at-eol
